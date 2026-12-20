@@ -1,0 +1,5 @@
+out/
+*.class
+/analysis_report.txt
+.idea/
+*.iml
