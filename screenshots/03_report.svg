@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="649" height="685" viewBox="0 0 649 685">
+<rect width="649" height="685" rx="10" fill="#1e1e2e"/>
+<rect width="649" height="28" rx="10" fill="#2d2d3f"/><rect y="18" width="649" height="10" fill="#2d2d3f"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="324.5" y="18" fill="#a6adc8" font-family="Consolas, Menlo, monospace" font-size="12" text-anchor="middle">analysis_report.txt</text>
+<text x="18" y="40" fill="#f9e2af" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">$ java -cp out Main data/article_input.txt data/analysis_report.txt</text>
+<text x="18" y="59" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="78" fill="#89b4fa" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">=== TEXT ANALYSIS REPORT ===</text>
+<text x="18" y="97" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="116" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Source File: article_input.txt</text>
+<text x="18" y="135" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="154" fill="#89b4fa" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">--- 1. STRUCTURAL METRICS ---</text>
+<text x="18" y="173" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Characters (with spaces):   130</text>
+<text x="18" y="192" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Characters (no spaces):     107</text>
+<text x="18" y="211" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Alphabetic Words:           23</text>
+<text x="18" y="230" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Numeric Tokens:             1 (2.5)</text>
+<text x="18" y="249" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Sentences:                  3</text>
+<text x="18" y="268" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Avg. Sentence Length:       7.67 words</text>
+<text x="18" y="287" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Avg. Word Length:           4.26 letters</text>
+<text x="18" y="306" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Longest Word:               reviewed (8)</text>
+<text x="18" y="325" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Shortest Word:              Dr (2)</text>
+<text x="18" y="344" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="363" fill="#89b4fa" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">--- 2. READABILITY &amp; VOCABULARY ---</text>
+<text x="18" y="382" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Estimated Syllables:        29</text>
+<text x="18" y="401" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Flesch Reading Ease:        92.38 / 100 (Very Easy)</text>
+<text x="18" y="420" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Flesch-Kincaid Grade:       2.28</text>
+<text x="18" y="439" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Unique Words:               17</text>
+<text x="18" y="458" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Vocabulary Richness (TTR):  73.91%</text>
+<text x="18" y="477" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="496" fill="#89b4fa" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">--- 3. TOP KEYWORDS &amp; PHRASES (EXCLUDING STOP-WORDS) ---</text>
+<text x="18" y="515" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Top Words:    plan (2), clear (2), smith (1), reviewed (1), million (1)</text>
+<text x="18" y="534" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Top 2-Grams:  None</text>
+<text x="18" y="553" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Top 3-Grams:  None</text>
+<text x="18" y="572" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="591" fill="#89b4fa" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">--- 4. SENTIMENT &amp; TONE ANALYSIS ---</text>
+<text x="18" y="610" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Positive Signals: &quot;clear&quot; (+1), &quot;clear&quot; (+1), &quot;not worried&quot; (+1, negated)</text>
+<text x="18" y="629" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Negative Signals: None</text>
+<text x="18" y="648" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Net Sentiment Score: +3 (POSITIVE)</text>
+</svg>

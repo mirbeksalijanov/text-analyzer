@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="867" height="552" viewBox="0 0 867 552">
+<rect width="867" height="552" rx="10" fill="#1e1e2e"/>
+<rect width="867" height="28" rx="10" fill="#2d2d3f"/><rect y="18" width="867" height="10" fill="#2d2d3f"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="433.5" y="18" fill="#a6adc8" font-family="Consolas, Menlo, monospace" font-size="12" text-anchor="middle">Custom option, sentiment, KWIC</text>
+<text x="18" y="40" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: 8</text>
+<text x="18" y="59" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Word-length distribution:</text>
+<text x="18" y="78" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   1 letters | #####                          4</text>
+<text x="18" y="97" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   2 letters | #####                          4</text>
+<text x="18" y="116" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   3 letters | ############################## 22</text>
+<text x="18" y="135" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   4 letters | ##############                 10</text>
+<text x="18" y="154" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   5 letters | ###############                11</text>
+<text x="18" y="173" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   6 letters | #                              1</text>
+<text x="18" y="192" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   7 letters | ###########                    8</text>
+<text x="18" y="211" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   8 letters | ##########                     7</text>
+<text x="18" y="230" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">   9 letters | ####                           3</text>
+<text x="18" y="249" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">  10 letters | ###                            2</text>
+<text x="18" y="268" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">  11 letters | #                              1</text>
+<text x="18" y="287" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Estimated reading time: 0 min 22 sec (200 words/min)</text>
+<text x="18" y="306" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="325" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: 11</text>
+<text x="18" y="344" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Positive: &quot;fast&quot; (+1), &quot;excellent&quot; (+1), &quot;helpful&quot; (+1), &quot;satisfied&quot; (+1)</text>
+<text x="18" y="363" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Negative: &quot;not comfortable&quot; (-1, negated), &quot;cheap&quot; (-1), &quot;not recommend&quot; (-1, negated), &quot;weak&quot; (-1)</text>
+<text x="18" y="382" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Net score: 0 (NEUTRAL)</text>
+<text x="18" y="401" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="420" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: 12</text>
+<text x="18" y="439" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Word to search: not</text>
+<text x="18" y="458" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Words of context on each side? [3] 3</text>
+<text x="18" y="477" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">2 occurrence(s):</text>
+<text x="18" y="496" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">  ... ear cushions are [not] comfortable after two ...</text>
+<text x="18" y="515" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">  ... but I would [not] recommend it for ...</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="976" height="609" viewBox="0 0 976 609">
+<rect width="976" height="609" rx="10" fill="#1e1e2e"/>
+<rect width="976" height="28" rx="10" fill="#2d2d3f"/><rect y="18" width="976" height="10" fill="#2d2d3f"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="488.0" y="18" fill="#a6adc8" font-family="Consolas, Menlo, monospace" font-size="12" text-anchor="middle">Text Analyzer — menu</text>
+<text x="18" y="40" fill="#f9e2af" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">$ java -cp out Main</text>
+<text x="18" y="59" fill="#89b4fa" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">=== TEXT ANALYZER ===</text>
+<text x="18" y="78" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Enter the path to a text file (e.g. data/article_input.txt): Error: file not found: nofile.txt</text>
+<text x="18" y="97" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Please try again.</text>
+<text x="18" y="116" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Enter the path to a text file (e.g. data/article_input.txt): Loaded test12_customer_review.txt (439 characters).</text>
+<text x="18" y="135" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"></text>
+<text x="18" y="154" fill="#89b4fa" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">---------- MENU (test12_customer_review.txt) ----------</text>
+<text x="18" y="173" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 1. Total word count</text>
+<text x="18" y="192" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 2. Unique word count</text>
+<text x="18" y="211" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 3. Average word length</text>
+<text x="18" y="230" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 4. Sentence count</text>
+<text x="18" y="249" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 5. Most frequent words</text>
+<text x="18" y="268" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 6. Longest word</text>
+<text x="18" y="287" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 7. Shortest word</text>
+<text x="18" y="306" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 8. Custom: word-length histogram &amp; reading time</text>
+<text x="18" y="325" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 9. Readability (syllables, Flesch, Flesch-Kincaid)</text>
+<text x="18" y="344" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">10. Repeated phrases (2-grams and 3-grams)</text>
+<text x="18" y="363" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">11. Sentiment analysis (negation-aware)</text>
+<text x="18" y="382" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">12. Keyword in context (KWIC) search</text>
+<text x="18" y="401" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">13. Show sentences</text>
+<text x="18" y="420" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">14. Full report (save to file)</text>
+<text x="18" y="439" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">15. Open another file</text>
+<text x="18" y="458" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve"> 0. Exit</text>
+<text x="18" y="477" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: Total words: 73</text>
+<text x="18" y="496" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: Unique words: 58</text>
+<text x="18" y="515" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: Average word length: 4.78 letters</text>
+<text x="18" y="534" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: Sentences: 6</text>
+<text x="18" y="553" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: Longest word: comfortable (11)</text>
+<text x="18" y="572" fill="#cdd6f4" font-family="Consolas, Menlo, monospace" font-size="14" xml:space="preserve">Choose an option: Shortest word: I (1)</text>
+</svg>
