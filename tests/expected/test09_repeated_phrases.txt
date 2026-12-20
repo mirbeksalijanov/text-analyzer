@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test09_repeated_phrases.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   161
+Characters (no spaces):     138
+Alphabetic Words:           24
+Numeric Tokens:             0
+Sentences:                  4
+Avg. Sentence Length:       6.00 words
+Avg. Word Length:           5.58 letters
+Longest Word:               customer (8)
+Shortest Word:              I (1)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        43
+Flesch Reading Ease:        49.17 / 100 (Difficult)
+Flesch-Kincaid Grade:       7.89
+Unique Words:               16
+Vocabulary Richness (TTR):  66.67%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    customer (4), service (4), team (3), answered (1), quickly (1)
+Top 2-Grams:  "customer service" (4), "the customer" (3), "service team" (3)
+Top 3-Grams:  "the customer service" (3), "customer service team" (3)
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "friendly" (+1)
+Negative Signals: None
+Net Sentiment Score: +1 (POSITIVE)

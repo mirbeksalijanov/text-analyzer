@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test12_customer_review.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   439
+Characters (no spaces):     365
+Alphabetic Words:           73
+Numeric Tokens:             1 (24)
+Sentences:                  6
+Avg. Sentence Length:       12.17 words
+Avg. Word Length:           4.78 letters
+Longest Word:               comfortable (11)
+Shortest Word:              I (1)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        112
+Flesch Reading Ease:        64.69 / 100 (Standard)
+Flesch-Kincaid Grade:       7.26
+Unique Words:               58
+Vocabulary Richness (TTR):  79.45%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    hours (2), ordered (1), wireless (1), headphones (1), last (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "fast" (+1), "excellent" (+1), "helpful" (+1), "satisfied" (+1)
+Negative Signals: "not comfortable" (-1, negated), "cheap" (-1), "not recommend" (-1, negated), "weak" (-1)
+Net Sentiment Score: 0 (NEUTRAL)

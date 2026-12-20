@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test01_sample_article.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   130
+Characters (no spaces):     107
+Alphabetic Words:           23
+Numeric Tokens:             1 (2.5)
+Sentences:                  3
+Avg. Sentence Length:       7.67 words
+Avg. Word Length:           4.26 letters
+Longest Word:               reviewed (8)
+Shortest Word:              Dr (2)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        29
+Flesch Reading Ease:        92.38 / 100 (Very Easy)
+Flesch-Kincaid Grade:       2.28
+Unique Words:               17
+Vocabulary Richness (TTR):  73.91%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    plan (2), clear (2), smith (1), reviewed (1), million (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "clear" (+1), "clear" (+1), "not worried" (+1, negated)
+Negative Signals: None
+Net Sentiment Score: +3 (POSITIVE)

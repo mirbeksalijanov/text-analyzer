@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test07_single_word.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   5
+Characters (no spaces):     5
+Alphabetic Words:           1
+Numeric Tokens:             0
+Sentences:                  1
+Avg. Sentence Length:       1.00 words
+Avg. Word Length:           5.00 letters
+Longest Word:               Hello (5)
+Shortest Word:              Hello (5)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        2
+Flesch Reading Ease:        36.62 / 100 (Difficult)
+Flesch-Kincaid Grade:       8.40
+Unique Words:               1
+Vocabulary Richness (TTR):  100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    hello (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: None
+Net Sentiment Score: 0 (NEUTRAL)

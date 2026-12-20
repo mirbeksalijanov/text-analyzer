@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test11_case_apostrophes.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   101
+Characters (no spaces):     83
+Alphabetic Words:           19
+Numeric Tokens:             0
+Sentences:                  3
+Avg. Sentence Length:       6.33 words
+Avg. Word Length:           3.84 letters
+Longest Word:               well-known (9)
+Shortest Word:              a (1)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        22
+Flesch Reading Ease:        102.45 / 100 (Very Easy)
+Flesch-Kincaid Grade:       0.54
+Unique Words:               18
+Vocabulary Richness (TTR):  94.74%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    cat (3), stop (1), well-known (1), fact (1), friends (1)
+Top 2-Grams:  "the cat" (3)
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "isn't angry" (+1, negated), "happy" (+1)
+Negative Signals: None
+Net Sentiment Score: +2 (POSITIVE)

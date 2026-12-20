@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test03_decimals_numbers.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   110
+Characters (no spaces):     91
+Alphabetic Words:           15
+Numeric Tokens:             5 (2.5, 3.75, 1,200, 2024, 0.5)
+Sentences:                  3
+Avg. Sentence Length:       5.00 words
+Avg. Word Length:           4.60 letters
+Longest Word:               dollars (7)
+Shortest Word:              to (2)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        21
+Flesch Reading Ease:        83.32 / 100 (Easy)
+Flesch-Kincaid Grade:       2.88
+Unique Words:               15
+Vocabulary Richness (TTR):  100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    price (1), rose (1), dollars (1), sales (1), reached (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: None
+Negative Signals: "failed" (-1)
+Net Sentiment Score: -1 (NEGATIVE)

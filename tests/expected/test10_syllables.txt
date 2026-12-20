@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test10_syllables.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   123
+Characters (no spaces):     103
+Alphabetic Words:           21
+Numeric Tokens:             0
+Sentences:                  3
+Avg. Sentence Length:       7.00 words
+Avg. Word Length:           4.67 letters
+Longest Word:               Readability (11)
+Shortest Word:              a (1)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        34
+Flesch Reading Ease:        62.76 / 100 (Standard)
+Flesch-Kincaid Grade:       6.24
+Unique Words:               19
+Vocabulary Richness (TTR):  90.48%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    table (1), apple (1), cake (1), jumped (1), wanted (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "beautiful" (+1)
+Negative Signals: None
+Net Sentiment Score: +1 (POSITIVE)

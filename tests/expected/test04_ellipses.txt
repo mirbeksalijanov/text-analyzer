@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test04_ellipses.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   117
+Characters (no spaces):     97
+Alphabetic Words:           21
+Numeric Tokens:             0
+Sentences:                  3
+Avg. Sentence Length:       7.00 words
+Avg. Word Length:           4.05 letters
+Longest Word:               beautiful (9)
+Shortest Word:              I (1)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        26
+Flesch Reading Ease:        94.99 / 100 (Very Easy)
+Flesch-Kincaid Grade:       1.75
+Unique Words:               19
+Vocabulary Richness (TTR):  90.48%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    well (1), sure (1), say (1), ending (1), strange (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "beautiful" (+1)
+Negative Signals: None
+Net Sentiment Score: +1 (POSITIVE)

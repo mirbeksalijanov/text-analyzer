@@ -1,0 +1,31 @@
+=== TEXT ANALYSIS REPORT ===
+
+Source File: test02_abbreviations.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):   143
+Characters (no spaces):     117
+Alphabetic Words:           26
+Numeric Tokens:             1 (9)
+Sentences:                  3
+Avg. Sentence Length:       8.67 words
+Avg. Word Length:           3.88 letters
+Longest Word:               discussed (9)
+Shortest Word:              Mr (2)
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:        35
+Flesch Reading Ease:        84.15 / 100 (Easy)
+Flesch-Kincaid Grade:       3.67
+Unique Words:               26
+Vocabulary Richness (TTR):  100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:    brown (1), lee (1), met (1), adams (1), us (1)
+Top 2-Grams:  None
+Top 3-Grams:  None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals: "useful" (+1)
+Negative Signals: None
+Net Sentiment Score: +1 (POSITIVE)
